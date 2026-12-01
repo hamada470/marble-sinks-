@@ -103,29 +103,8 @@
         .call-float { position: fixed; bottom: 20px; left: 20px; background: #2563eb; color: #fff; width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; box-shadow: 0 4px 12px rgba(37,99,235,0.4); z-index: 999; text-decoration: none; transition: transform 0.3s ease; }
         .call-float:hover { transform: scale(1.08); }
 
-        .wa-float-btn { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: #fff; width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 26px; box-shadow: 0 4px 12px rgba(37,211,102,0.4); z-index: 1000; cursor: pointer; transition: transform 0.3s ease; border: none; }
+        .wa-float-btn { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: #fff; width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 26px; box-shadow: 0 4px 12px rgba(37,211,102,0.4); z-index: 1000; cursor: pointer; transition: transform 0.3s ease; text-decoration: none; }
         .wa-float-btn:hover { transform: scale(1.08); }
-        .wa-chat-popup { display: none; position: fixed; bottom: 85px; right: 20px; width: 310px; max-width: calc(100vw - 40px); background: #1c221e; color: #fff; border-radius: 14px; box-shadow: 0 8px 25px rgba(0,0,0,0.5); z-index: 1000; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); }
-        .wa-chat-popup.active { display: block; animation: popupSlideUp 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
-        @keyframes popupSlideUp { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
-        .wa-popup-header { background: #2d3831; padding: 10px 12px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.05); }
-        .wa-header-info { display: flex; align-items: center; gap: 8px; }
-        .wa-header-icon { width: 32px; height: 32px; background: #128c7e; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; }
-        .wa-header-text { font-size: 12px; }
-        .wa-header-title { font-weight: bold; color: #fff; line-height: 1.2; }
-        .wa-header-status { font-size: 10px; color: #25d366; display: flex; align-items: center; gap: 4px; }
-        .wa-status-dot { width: 6px; height: 6px; background: #25d366; border-radius: 50%; display: inline-block; }
-        .wa-close-btn { color: #8a9990; font-size: 15px; cursor: pointer; background: none; border: none; }
-        .wa-popup-body { padding: 12px; background: #121614; display: flex; flex-direction: column; gap: 8px; }
-        .wa-msg-box { background: #222d27; border-radius: 10px; padding: 10px; font-size: 12px; color: #e1e7e4; line-height: 1.4; border: 1px solid rgba(255,255,255,0.05); }
-        .wa-quick-options { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; margin-top: 4px; }
-        .wa-quick-btn { background: #222d27; color: #c3d1c9; border: 1px solid #324239; padding: 6px 12px; border-radius: 15px; font-size: 11px; cursor: pointer; transition: 0.2s; text-align: right; width: 100%; }
-        .wa-quick-btn:hover { background: #2c3a32; color: #fff; border-color: #25d366; }
-        .wa-popup-footer { padding: 8px 10px; background: #1c221e; display: flex; align-items: center; gap: 6px; border-top: 1px solid rgba(255,255,255,0.05); }
-        .wa-input-box { flex: 1; background: #0f1311; border: 1px solid #2b3630; border-radius: 18px; padding: 6px 12px; color: #fff; font-size: 12px; outline: none; }
-        .wa-send-btn { background: #25d366; color: #fff; border: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 14px; }
-        .wa-direct-call { text-align: center; padding: 6px; font-size: 11px; color: #8a9990; border-top: 1px solid rgba(255,255,255,0.05); background: #171d19; }
-        .wa-direct-call a { color: #facc15; text-decoration: none; font-weight: bold; }
 
         footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 20px; margin-top: 40px; font-size: 13px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
         .footer-logo { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; border: 2px solid #fbbf24; background: #fff; padding: 2px; }
@@ -347,88 +326,12 @@
     <!-- زر الاتصال العائم المباشر -->
     <a href="tel:+966569629485" class="call-float" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
 
-    <!-- نافذة الواتساب العائمة التفاعلية -->
-    <button class="wa-float-btn" id="waFloatBtn" onclick="toggleWaChat()" aria-label="WhatsApp Chat">
+    <!-- زر الواتساب العائم المباشر -->
+    <a href="https://wa.me/966569629485" target="_blank" rel="noopener noreferrer" class="wa-float-btn" id="waFloatBtn" aria-label="WhatsApp Chat">
         <i class="fa-brands fa-whatsapp" id="waIcon"></i>
-    </button>
-
-    <div class="wa-chat-popup active" id="waChatPopup">
-        <div class="wa-popup-header">
-            <div class="wa-header-info">
-                <div class="wa-header-icon"><i class="fa-brands fa-whatsapp"></i></div>
-                <div class="wa-header-text">
-                    <div class="wa-header-title">محادثة مباشرة – شركة معمار البناء بالرياض</div>
-                    <div class="wa-header-status"><span class="wa-status-dot"></span> متصلون الآن - رد خلال دقائق</div>
-                </div>
-            </div>
-            <button class="wa-close-btn" onclick="toggleWaChat()"><i class="fa-solid fa-xmark"></i></button>
-        </div>
-        <div class="wa-popup-body">
-            <div class="wa-msg-box">
-                أهلاً وسهلاً بك في شركة معمار البناء للمقاولات لتفصيل مغاسل الرخام الطبيعي والمودرن وتركيب الرخام بالرياض. مالك النشاط: أحمد محمد محمود حسين. اكتب طلبك وسنرد عليك فوراً.
-            </div>
-            <div class="wa-quick-options">
-                <button class="wa-quick-btn" onclick="sendWaPreset('أريد استفسار عن تفصيل مغاسل رخام مودرن وطبيعي بالرياض')">طلب تفصيل مغاسل رخام ومودرن</button>
-                <button class="wa-quick-btn" onclick="sendWaPreset('أريد استفسار ومعاينة لأعمال تركيب الرخام ومغاسل الرخام الصناعي')">طلب تركيب رخام ومغاسل صناعي</button>
-                <button class="wa-quick-btn" onclick="sendWaPreset('أريد خدمة توصيل مياه (وايت مياه) بالرياض')">طلب توصيل مياه (وايت مياه)</button>
-            </div>
-        </div>
-        <div class="wa-popup-footer">
-            <input type="text" id="waCustomMsg" class="wa-input-box" placeholder="اكتب رسالتك هنا..." onkeypress="handleKeyPress(event)">
-            <button class="wa-send-btn" onclick="sendWaCustom()"><i class="fa-solid fa-paper-plane"></i></button>
-        </div>
-        <div class="wa-direct-call">
-            أو اتصل مباشرة بالمعلم: <a href="tel:+966569629485">0569629485</a>
-        </div>
-    </div>
+    </a>
 
     <script>
-        const phoneNumber = "966569629485";
-
-        window.addEventListener('DOMContentLoaded', () => {
-            const popup = document.getElementById('waChatPopup');
-            const icon = document.getElementById('waIcon');
-            if (popup.classList.contains('active')) {
-                icon.className = "fa-solid fa-xmark";
-            } else {
-                icon.className = "fa-brands fa-whatsapp";
-            }
-        });
-
-        function toggleWaChat() {
-            const popup = document.getElementById('waChatPopup');
-            const icon = document.getElementById('waIcon');
-            popup.classList.toggle('active');
-            if (popup.classList.contains('active')) {
-                icon.className = "fa-solid fa-xmark";
-            } else {
-                icon.className = "fa-brands fa-whatsapp";
-            }
-        }
-
-        function sendWaPreset(text) {
-            const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(text)}`;
-            window.open(url, '_blank');
-        }
-
-        function sendWaCustom() {
-            const input = document.getElementById('waCustomMsg');
-            const text = input.value.trim();
-            if(text !== "") {
-                const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(text)}`;
-                window.open(url, '_blank');
-                input.value = "";
-            } else {
-                sendWaPreset("السلام عليكم، أريد الاستفسار عن تفصيل مغاسل الرخام المودرن والطبيعي وخدمات الرخام بالرياض");
-            }
-        }
-
-        function handleKeyPress(e) {
-            if (e.key === 'Enter') {
-                sendWaCustom();
-            }
-        }
-
         function filterArticles() {
             var input = document.getElementById('searchInput');
             var filter = input.value.toLowerCase();
