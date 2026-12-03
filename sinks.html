@@ -10,9 +10,10 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
     <title>تفصيل مغاسل رخام | مغاسل رخام مودرن وفخمة حسب الطلب بالرياض - عروض تبدأ من 900 ريال</title>
     <meta name="description" content="أفضل ورشة تفصيل مغاسل رخام بالرياض بأقل سعر في الرياض. عروض خاصة لفترة محدودة: مغاسل رخام صناعي تبدأ من 900 ريال شاملة المغسلة والرف والمراية والتوصيل والتركيب. نقدم أرقى تصاميم مغاسل رخام مودرن وفخمة حسب الطلب.">
-    <meta name="keywords" content="تفصيل مغاسل رخام, مغاسل رخام مودرن, مغاسل رخام فخمة, تفصيل مغاسل رخام بالرياض, مغاسل رخام صناعي وطبيعي, مقاسات مغاسل الرخام, تفصيل مغسلة رخام حسب الطلب, تصميم مغاسل رخام فخمة, اسعار مغاسل الرخام في الرياض, عروض مغاسل رخام بالرياض, ارخص تفصيل مغاسل رخام بالرياض, مغاسل رخام صناعي رخيصة, تفصيل مغاسل رخام مع التركيب, مغاسل رخام مع مرايا ليد, ورشة تفصيل مغاسل بالرياض, مغاسل مجالس رخام فخمة, مغاسل ضيوف مودرن بالرياض, تركيب مغاسل رخام بالرياض">
+    <meta name="keywords" content="تفصيل مغاسل رخام, مغاسل رخام مودرن, مغاسل رخام فخمة, تفصيل مغاسل رخام بالرياض, مغاسل رخام صناعي وطبيعي, مقاسات مغاسل الرخام, تفصيل مغسلة رخام حسب الطلب, تصميم مغاسل رخام فخمة, اسعار مغاسل الرخام في الرياض, عروض مغاسل رخام بالرياض, ارخص تفصيل مغاسل رخام بالرياض, مغاسل رخام صناعي رخيصة, تفصيل مغاسل رخام مع التركيب, مغاسل رخام مع مرايا ليد, ورشة تفصيل مغاسل بالرياض, مغاسل مجالس رخام فخمة, مغاسل ضيوف مودرن بالرياض, تركيب مغاسل رخام بالرياض, تفصيل مغاسل حمامات الرياض, مغاسل كوريان بالرياض, مغاسل رخام حوضين الرياض, مغاسل رخام حوض واحد, مغاسل رخام طبيعي الرياض, مغاسل رخام صناعي الرياض, معلم رخام ومغاسل بالرياض">
     
     <!-- بيانات النشاط التجاري المحلي والعروض (Structured Data) -->
     <script type="application/ld+json">
@@ -537,6 +538,30 @@
 <footer>
     جميع الحقوق محفوظة © 2026 - مؤسسة الجودة والفن للمقاولات العامة (بإدارة / أحمد محمد محمود حسين)
 </footer>
+
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a');
+    if (!link || !link.href) return;
+
+    var href = link.getAttribute('href') || '';
+    var isPhone = href.indexOf('tel:') === 0;
+    var isWhatsApp = href.indexOf('wa.me') !== -1 || href.indexOf('whatsapp.com') !== -1;
+
+    if (!isPhone && !isWhatsApp) return;
+
+    window.dataLayer.push({
+      event: isPhone ? 'click_phone_call' : 'click_whatsapp_chat',
+      contact_type: isPhone ? 'phone' : 'whatsapp',
+      contact_url: href,
+      button_text: (link.innerText || link.getAttribute('aria-label') || '').trim()
+    });
+  }, true);
+})();
+</script>
 
 </body>
 </html>
