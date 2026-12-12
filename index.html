@@ -27,8 +27,8 @@
     <!-- بيانات الملكية والتحقق للمعلن -->
     <meta name="author" content="أحمد محمد محمود حسين">
     <meta name="copyright" content="شركة معمار البناء للمقاولات شركة شخص واحد - مالك النشاط: أحمد محمد محمود حسين">
-    <meta name="description" content="أفضل ورشة تفصيل مغاسل رخام بالرياض. متخصصون في تفصيل مغاسل رخام مودرن، تفصيل مغاسل رخام صناعي، مغاسل رخام طبيعي فاخرة، تركيب رخام، وأمهر مبلط سيراميك. اتصل الآن: 0563645006">
-    <meta name="keywords" content="تفصيل مغاسل رخام, تفصيل مغاسل رخام بالرياض, مغاسل رخام مودرن, مغاسل رخام طبيعي, تفصيل مغاسل رخام صناعي, تركيب رخام, معلم رخام بالرياض, معلم تركيب سيراميك, معلم بلاط, شركة معمار البناء">
+    <meta name="description" content="أفضل ورشة تفصيل مغاسل رخام بالرياض. متخصصون في تفصيل مغاسل رخام مودرن، تفصيل مغاسل رخام صناعي، مغاسل رخام طبيعي فاخرة، مغاسل رخام كوريان، تركيب رخام، وأمهر مبلط سيراميك. اتصل الآن: 0563645006">
+    <meta name="keywords" content="تفصيل مغاسل رخام, تفصيل مغاسل رخام بالرياض, ورشة تفصيل مغاسل رخام, مغاسل رخام مودرن, مغاسل رخام طبيعي, تفصيل مغاسل رخام صناعي, مغاسل رخام كوريان, مغاسل رخام فخمة بالرياض, تفصيل مغاسل رخام للفلل والقصور, تركيب رخام, معلم رخام بالرياض, معلم تركيب سيراميك, معلم بلاط, شركة معمار البناء">
     
     <!-- صور الأيقونة الشعار w5.png -->
     <link rel="icon" href="w5.png" type="image/png">
@@ -88,11 +88,11 @@
         .section-card ul { margin-right: 18px; margin-bottom: 12px; color: #334155; }
         .section-card ul li { margin-bottom: 6px; font-size: 13px; }
 
-        /* Images Styling */
-        .section-main-img { width: 100%; max-height: 320px; object-fit: contain; border-radius: 10px; margin: 12px 0; background: #f8fafc; padding: 8px; border: 1px solid #e2e8f0; }
-        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 15px; }
-        .gallery-img { width: 100%; height: 180px; object-fit: cover; border-radius: 10px; border: 1px solid #e2e8f0; transition: transform 0.3s ease; }
-        .gallery-img:hover { transform: scale(1.02); }
+        /* Images Styling - بحجم الشاشة كاملة وبدون قص مزعج */
+        .section-main-img { width: 100%; height: auto; max-height: none; object-fit: contain; border-radius: 10px; margin: 12px 0; background: #f8fafc; padding: 4px; border: 1px solid #e2e8f0; display: block; }
+        .gallery-grid { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 15px; }
+        .gallery-img { width: 100%; height: auto; max-height: none; object-fit: contain; border-radius: 12px; border: 1px solid #e2e8f0; background: #f8fafc; display: block; transition: transform 0.3s ease; }
+        .gallery-img:hover { transform: scale(1.01); }
 
         /* Search Box */
         .search-container { margin-bottom: 20px; text-align: center; }
@@ -122,11 +122,11 @@
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "شركة معمار البناء للمقاولات شركة شخص واحد لتفصيل مغاسل الرخام وتركيب الرخام والسيراميك والبورسلان بالرياض",
-      "alternateName": ["تفصيل مغاسل رخام", "تفصيل مغاسل رخام بالرياض", "مغاسل رخام مودرن", "مغاسل رخام طبيعي", "تفصيل مغاسل رخام صناعي", "تركيب رخام", "معلم رخام بالرياض"],
+      "alternateName": ["تفصيل مغاسل رخام", "تفصيل مغاسل رخام بالرياض", "مغاسل رخام مودرن", "مغاسل رخام طبيعي", "تفصيل مغاسل رخام صناعي", "مغاسل رخام كوريان", "ورشة تفصيل مغاسل رخام", "تركيب رخام", "معلم رخام بالرياض"],
       "image": "w5.png",
       "url": "https://mo3lem-ceramic.com",
       "telephone": "+966563645006",
-      "description": "أفضل ورشة تفصيل مغاسل رخام بالرياض ومعلم رخام متخصص في تفصيل مغاسل رخام مودرن وطبيعي وصناعي وتركيب الرخام والسيراميك بمدينة الرياض.",
+      "description": "أفضل ورشة تفصيل مغاسل رخام بالرياض ومعلم رخام متخصص في تفصيل مغاسل رخام مودرن وطبيعي وصناعي وكوريان وتركيب الرخام والسيراميك بمدينة الرياض.",
       "provider": {
         "@type": "Organization",
         "name": "شركة معمار البناء للمقاولات شركة شخص واحد",
@@ -153,9 +153,9 @@
         
         <!-- روابط القائمة الرئيسية -->
         <ul class="main-menu">
+            <li><a href="#works">أعمالنا</a></li>
             <li><a href="#about">من نحن</a></li>
             <li><a href="#services">خدماتنا</a></li>
-            <li><a href="#works">أعمالنا</a></li>
             <li><a href="#contact">اتصل بنا</a></li>
         </ul>
 
@@ -164,6 +164,7 @@
 
     <!-- شريط التنقل السريع بين الأقسام الـ 15 -->
     <nav class="nav-sections">
+        <a href="#works" class="nav-btn">صور المغاسل</a>
         <a href="#sec1" class="nav-btn">1. تفصيل مغاسل رخام</a>
         <a href="#sec2" class="nav-btn">2. مغاسل رخام مودرن</a>
         <a href="#sec3" class="nav-btn">3. مغاسل رخام طبيعي</a>
@@ -185,48 +186,29 @@
     <section class="hero" id="home">
         <span class="badge">⭐ الخيار الأول في تفصيل مغاسل الرخام، الرخام المودرن وتركيب الرخام بالرياض</span>
         <h1>شركة معمار البناء للمقاولات بالرياض <br><span>تفصيل مغاسل رخام مودرن وطبيعي، وصناعي، وتركيب الرخام</span></h1>
-        <p>مرحباً بك في **شركة معمار البناء للمقاولات شركة شخص واحد** (بإدارة / أحمد محمد محمود حسين). نحن المتخصصون الأوائل في **تفصيل مغاسل رخام بالرياض**، **مغاسل رخام مودرن**، **مغاسل رخام طبيعي**، و**تفصيل مغاسل رخام صناعي** بأعلى معايير الجودة والفخامة الفندقية، إضافة إلى خبرتنا الواسعة في **تركيب رخام** الأرضيات والجدران وخدمات **معلم رخام بالرياض**.</p>
+        <p>مرحباً بك في **شركة معمار البناء للمقاولات شركة شخص واحد** (بإدارة / أحمد محمد محمود حسين). نحن المتخصصون الأوائل في **تفصيل مغاسل رخام بالرياض**، **مغاسل رخام مودرن**، **مغاسل رخام طبيعي**، **مغاسل رخام كوريان** و**تفصيل مغاسل رخام صناعي** بأعلى معايير الجودة والفخامة الفندقية، إضافة إلى خبرتنا الواسعة في **تركيب رخام** الأرضيات والجدران وخدمات **معلم رخام بالرياض**.</p>
         <div class="hero-btns">
             <a href="https://wa.me/966563645006" target="_blank" rel="noopener noreferrer" class="btn-wa"><i class="fa-brands fa-whatsapp"></i> واتساب مباشر</a>
             <a href="tel:+966563645006" class="btn-ph"><i class="fa-solid fa-phone"></i> اتصل بنا الآن</a>
         </div>
     </section>
 
-    <!-- قسم من نحن -->
-    <div class="container" id="about">
-        <div class="section-card">
-            <h2><span class="num">✦</span> من نحن</h2>
-            <p>نحن <strong>شركة معمار البناء للمقاولات شركة شخص واحد</strong> (بإدارة / أحمد محمد محمود حسين)، نُعد الرواد المتخصصين في <strong>تفصيل مغاسل رخام بالرياض</strong> بجميع أنواعها (مودرن، طبيعي، وصناعي). نمتلك ورشاً متكاملة لتصميم وتفصيل وتركيب الرخام والسيراميك بأعلى دقة هندسية لنلبي تطلعات عملائنا ونضمن الفخامة المطلقة لمشاريعهم.</p>
-        </div>
-    </div>
-
-    <!-- قسم خدماتنا -->
-    <div class="container" id="services">
-        <div class="section-card">
-            <h2><span class="num">✦</span> خدماتنا الأساسية في الرخام والمغاسل</h2>
-            <p>نقدم باقة متكاملة من خدمات تفصيل المغاسل والتشطيبات الفاخرة بالرياض:</p>
-            <ul>
-                <li>تفصيل مغاسل رخام مودرن بتصميمات هندسية فريدة وعصرية.</li>
-                <li>تفصيل مغاسل رخام طبيعي (مثل الكرارا والستاتواريو والماركينا).</li>
-                <li>تفصيل مغاسل رخام صناعي وكوريان مقاوم للرطوبة والبكتيريا.</li>
-                <li>تركيب رخام الأرضيات، الجدران، الدرج، والواجهات الميكانيكية بالرياض.</li>
-            </ul>
-        </div>
-    </div>
-
     <main class="container">
 
-        <!-- محرك البحث السريع -->
-        <div class="search-container">
-            <input type="text" id="searchInput" class="search-box" placeholder="ابحث عن المقال أو الخدمة..." onkeyup="filterArticles()">
-        </div>
-
-        <!-- معرض الصور الكامل لجميع صور المشروع -->
+        <!-- معرض صور المغاسل والرخام في أول الموقع بحجم الشاشة كاملة -->
         <div class="section-card" id="works">
-            <h2>معرض أعمال وتصاميم مغاسل الرخام والرخام الفاخر بالرياض (أعمالنا)</h2>
-            <img src="w5.png" alt="تفصيل مغاسل رخام مودرن وطبيعي وصناعي بالرياض" class="section-main-img">
-            <p>استعرض سابقة أعمالنا في تفصيل مغاسل الرخام الطبيعي والصناعي والمودرن وتركيب الرخام والسيراميك بأعلى جودة:</p>
+            <h2>معرض صور تفصيل مغاسل رخام مودرن وطبيعي وصناعي بالرياض</h2>
+            <p>استعرض صور المغاسل والتصاميم المنفذة في ورشنا بالرياض: <strong>تفصيل مغاسل رخام</strong>، <strong>مغاسل رخام مودرن</strong>، <strong>مغاسل رخام طبيعي</strong>، و<strong>مغاسل رخام صناعي وكوريان</strong> بأعلى دقة وتشطيب فندقي:</p>
             <div class="gallery-grid">
+                <img src="Hh1.webp" alt="تفصيل مغاسل رخام مودرن بالرياض" class="gallery-img">
+                <img src="Hh2.png" alt="مغاسل رخام طبيعي فاخر بالرياض" class="gallery-img">
+                <img src="Hh3.webp" alt="تفصيل مغاسل رخام صناعي وكوريان" class="gallery-img">
+                <img src="Hh4.png" alt="مغاسل رخام فخمة للفلل والقصور" class="gallery-img">
+                <img src="Hh5.png" alt="تفصيل مغاسل رخام بالرياض" class="gallery-img">
+                <img src="Hh6.png" alt="مغاسل رخام مودرن بتصاميم عصرية" class="gallery-img">
+                <img src="Hh7.png" alt="مغاسل رخام طبيعي كرارا وماركينا" class="gallery-img">
+                <img src="Hh8.png" alt="تفصيل مغاسل رخام فندقية بالرياض" class="gallery-img">
+                <img src="Hh9.png" alt="مغاسل رخام حديثة بالرياض" class="gallery-img">
                 <img src="x1.png" alt="معلم تركيب رخام ومغاسل بالرياض" class="gallery-img">
                 <img src="x2.jpg" alt="تفصيل مغاسل رخام بالرياض" class="gallery-img">
                 <img src="x3.jpg" alt="مغاسل رخام مودرن فاخرة" class="gallery-img">
@@ -237,19 +219,32 @@
                 <img src="12.jpg" alt="أعمال الرخام والمغاسل بالرياض" class="gallery-img">
                 <img src="13.png" alt="تفصيل مغاسل رخام عالية الجودة" class="gallery-img">
                 <img src="h1.jpg" alt="تركيب رخام وسيراميك بالرياض" class="gallery-img">
-                <img src="Hh1.webp" alt="مغاسل رخام مودرن بالرياض" class="gallery-img">
-                <img src="Hh2.png" alt="مغاسل رخام طبيعي فاخر" class="gallery-img">
-                <img src="Hh3.webp" alt="تفصيل مغاسل رخام صناعي" class="gallery-img">
-                <img src="Hh4.png" alt="تركيب رخام أرضيات وجدران" class="gallery-img">
-                <img src="Hh5.png" alt="معلم رخام بالرياض" class="gallery-img">
-                <img src="Hh6.png" alt="تصاميم مغاسل رخام عصرية" class="gallery-img">
-                <img src="Hh7.png" alt="أعمال رخام ومغاسل فندقية" class="gallery-img">
-                <img src="Hh8.png" alt="تشطيبات رخام وبورسلان" class="gallery-img">
-                <img src="Hh9.png" alt="مغاسل رخام فاخرة بالرياض" class="gallery-img">
                 <img src="unnamed (2).png" alt="أعمال تفصيل الرخام والمغاسل" class="gallery-img">
                 <img src="unnamed (5).png" alt="تركيب رخام ومغاسل مودرن" class="gallery-img">
-                <img src="work1.jpg" alt="منفذات أعمال الرخام بالرياض" class="gallery-img">
             </div>
+        </div>
+
+        <!-- قسم من نحن -->
+        <div class="section-card" id="about">
+            <h2><span class="num">✦</span> من نحن</h2>
+            <p>نحن <strong>شركة معمار البناء للمقاولات شركة شخص واحد</strong> (بإدارة / أحمد محمد محمود حسين)، نُعد الرواد المتخصصين في <strong>تفصيل مغاسل رخام بالرياض</strong> بجميع أنواعها (مودرن، طبيعي، وصناعي وكوريان). نمتلك ورشاً متكاملة لتصميم وتفصيل وتركيب الرخام والسيراميك بأعلى دقة هندسية لنلبي تطلعات عملائنا ونضمن الفخامة المطلقة لمشاريعهم.</p>
+        </div>
+
+        <!-- قسم خدماتنا -->
+        <div class="section-card" id="services">
+            <h2><span class="num">✦</span> خدماتنا الأساسية في الرخام والمغاسل</h2>
+            <p>نقدم باقة متكاملة من خدمات تفصيل المغاسل والتشطيبات الفاخرة بالرياض:</p>
+            <ul>
+                <li>تفصيل مغاسل رخام مودرن بتصميمات هندسية فريدة وعصرية.</li>
+                <li>تفصيل مغاسل رخام طبيعي (مثل الكرارا والستاتواريو والماركينا).</li>
+                <li>تفصيل مغاسل رخام صناعي وكوريان مقاوم للرطوبة والبكتيريا.</li>
+                <li>تركيب رخام الأرضيات، الجدران، الدرج، والواجهات الميكانيكية بالرياض.</li>
+            </ul>
+        </div>
+
+        <!-- محرك البحث السريع -->
+        <div class="search-container">
+            <input type="text" id="searchInput" class="search-box" placeholder="ابحث عن المقال أو الخدمة..." onkeyup="filterArticles()">
         </div>
 
         <!-- الأقسام الـ 15 كاملة ومفصلة مدعومة بقوة بالكلمات المفتاحية المطلوبة -->
